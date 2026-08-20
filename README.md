@@ -61,9 +61,6 @@ Topics:
 ['example', 'github']
 ```
 
-The tool also prints the raw JSON responses for the repository and languages
-endpoints before the summary.
-
 ## API Endpoints
 
 RepoInfo uses these GitHub REST API endpoints:
