@@ -29,9 +29,6 @@ def get_repository_info(repository):
     if response.status_code == 200 and lang_response.status_code == 200:
         data = response.json()
         lang_data = lang_response.json()
-        print(json.dumps(data, indent=4, sort_keys=True, ensure_ascii=False))
-        print(json.dumps(lang_data, indent=4, sort_keys=True, ensure_ascii=False))
-        print(type(lang_data))
         print(f"Results for {repository}")
         print(f"Forks: {data["forks"]}  Stars: {data["stargazers_count"]}")
         print(f"Main language: {data["language"]}")
